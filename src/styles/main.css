@@ -1,0 +1,73 @@
+ /* ================= GLOBAL RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ================= ROOT STRUCTURE ================= */
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;          /* prevent horizontal overflow */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+}
+
+/* React root */
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+/* ================= APP CONTAINER ================= */
+/* This is the single parent of your entire website */
+.app-container {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ================= IMAGE SAFETY ================= */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ================= SECTION SAFETY ================= */
+section {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* ================= LINK RESET ================= */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ================= LIST RESET ================= */
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* ================= SCROLLBAR HIDDEN (SCROLL WORKS) ================= */
+/* Chrome / Edge / Safari */
+::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+/* Firefox */
+html {
+  scrollbar-width: none;
+}
+
+/* IE / Old Edge */
+body {
+  -ms-overflow-style: none;
+}

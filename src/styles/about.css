@@ -1,0 +1,77 @@
+.about-page {
+  padding-top: 80px;
+  background-color: #f9f9f9;
+}
+
+/* HERO */
+.about-hero {
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.5)
+    ),
+    url("images/about-hero.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.about-hero h1 {
+  font-size: clamp(32px, 5vw, 48px);
+  margin-bottom: 10px;
+}
+
+.about-hero p {
+  font-size: clamp(16px, 2.5vw, 20px);
+}
+
+/* SECTIONS */
+.about-section {
+  padding: 60px 8%;
+  background-color: #ffffff;
+}
+
+.about-section:nth-child(even) {
+  background-color: #f3f3f3;
+}
+
+.about-section h2 {
+  margin-bottom: 16px;
+  font-size: 28px;
+}
+
+.about-section p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* SPLIT SECTION */
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+/* LIST */
+.about-list {
+  list-style: none;
+  padding: 0;
+}
+
+.about-list li {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .split {
+    grid-template-columns: 1fr;
+  }
+
+  .about-section {
+    padding: 40px 6%;
+  }
+}

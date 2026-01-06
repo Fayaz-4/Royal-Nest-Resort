@@ -1,0 +1,94 @@
+/* ================= ROOMS SECTION ================= */
+.rooms-section {
+  padding: 80px 60px;
+  background: #f8f8f8;
+  text-align: center;
+}
+
+.rooms-section h2 {
+  font-size: 36px;
+  margin-bottom: 50px;
+  color: #333;
+}
+
+/* GRID */
+.rooms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+}
+
+/* CARD */
+.room-card {
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.room-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* IMAGE */
+.room-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* CONTENT */
+.room-card-content {
+  padding: 25px;
+  text-align: left;
+}
+
+.room-card-content h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.room-card-content p {
+  font-size: 15px;
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.room-price {
+  display: block;
+  font-size: 18px;
+  font-weight: 600;
+  color: #b38b59; /* luxury gold tone */
+  margin-bottom: 15px;
+}
+
+/* BUTTON */
+.room-btn {
+  padding: 10px 22px;
+  border: 1px solid #b38b59;
+  background: transparent;
+  color: #b38b59;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.room-btn:hover {
+  background: #b38b59;
+  color: #ffffff;
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+  .rooms-section {
+    padding: 60px 20px;
+  }
+
+  .rooms-section h2 {
+    font-size: 28px;
+  }
+}

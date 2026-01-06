@@ -1,0 +1,202 @@
+/* ================= ADMIN AUTH BACKGROUND ================= */
+.admin-auth-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.65),
+      rgba(0, 0, 0, 0.65)
+    ),
+    url("https://images.unsplash.com/photo-1566073771259-6a8506099945");
+  background-size: cover;
+  background-position: center;
+}
+
+/* ================= ADMIN LOGIN CARD ================= */
+.admin-auth-card {
+  background: #ffffff;
+  padding: 35px 40px;
+  border-radius: 12px;
+  width: 360px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+  text-align: center;
+}
+
+.admin-auth-card h2 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.admin-auth-card p {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+/* ================= INPUTS ================= */
+.admin-auth-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* ================= BUTTON ================= */
+.admin-auth-card button {
+  width: 100%;
+  padding: 12px;
+  background: #f6b365;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.admin-auth-card button:hover {
+  opacity: 0.9;
+}
+
+/* ================= ADMIN DASHBOARD ================= */
+.admin-dashboard {
+  padding: 40px;
+}
+
+.admin-dashboard h2 {
+  margin-bottom: 30px;
+}
+
+/* ================= DASHBOARD ACTIONS ================= */
+.admin-actions {
+  display: flex;
+  gap: 20px;
+}
+
+.admin-actions button {
+  padding: 12px 20px;
+  background: #f6b365;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.admin-actions button:hover {
+  opacity: 0.9;
+}
+
+/* ================= ADMIN ROOMS ================= */
+.admin-room-card {
+  background: #fff;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.admin-room-card button {
+  margin-right: 10px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.add-room-btn {
+  margin-top: 20px;
+  padding: 10px 16px;
+  background: #333;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* ================= ADMIN DASHBOARD ================= */
+
+.admin-dashboard {
+  min-height: 100vh;
+  background: #f4f6f8;
+  padding: 30px;
+}
+
+/* ===== TOP BAR ===== */
+.admin-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: #ffffff;
+  padding: 18px 24px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+.admin-topbar h2 {
+  margin: 0;
+  color: #333;
+}
+
+/* ===== ACTION BUTTONS ===== */
+.admin-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.admin-actions button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  background: #f6b365;
+}
+
+.admin-actions button:hover {
+  opacity: 0.9;
+}
+
+.logout-btn {
+  background: #333;
+  color: #fff;
+}
+
+/* ===== MAIN CONTENT ===== */
+.admin-content {
+  margin-top: 30px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #ddd;
+  font-size: 14px;
+  text-align: center;
+}
+
+.admin-table th {
+  background: #f6b365;
+  color: #000;
+}
+
+.status-success {
+  color: green;
+  font-weight: 600;
+}
